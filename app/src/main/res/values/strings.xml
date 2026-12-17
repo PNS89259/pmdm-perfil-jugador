@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name" translatable="false">Perfil de jugador</string>
+    <string name="perfil_de_jugador">Perfil de jugador</string>
+    <string name="perfil_todav_a_no_guardado">Perfil todavía no guardado</string>
+    <string name="recibir_notificaciones">Recibir notificaciones</string>
+    <string name="preferencias">Preferencias</string>
+    <string name="configura_las_preferencias_de_tur_perfil_antes_de_guardar_los_cambios">Configura las preferencias de tur perfil antes de guardar los cambios.</string>
+    <string name="nombre_del_jugador">Nombre del jugador</string>
+    <string name="alias">Alias</string>
+    <string name="guardar_perfil">Guardar perfil</string>
+    <string name="ocutar_preferencias">Ocutar preferencias</string>
+    <string name="ver_ficha_completa">Ver ficha completa</string>
+    <string name="modo_oscuro">Modo oscuro</string>
+    <string name="nombre">Nombre</string>
+    <string name="notificaciones">Notificaciones</string>
+    <string name="modo_oscuro_ficha_completa">Modo Oscuro</string>
+    <string name="descripcion">Descripcion</string>
+    <string name="mostrar_preferencias">Mostrar Preferencias</string>
+    <string name="ocultar_preferencias">Ocultar Preferencias</string>
+    <string name="activadas">activadas</string>
+    <string name="desactivadas">desactivadas</string>
+    <string name="oscuro">oscuro</string>
+    <string name="claro">claro</string>
+    <string name="notificaciones_modo">%1$s * Notificaciones: %2$s * Modo: %3$s</string>
+    <string name="jugador_desconocido">Jugador Desconocido</string>
+    <string name="jugador_desconocido_ficha_completa">Jugador Desconocido</string>
+    <string name="activadas_ficha_completa">Activadas</string>
+    <string name="desactivadas_ficha_completa">Desactivadas</string>
+    <string name="notificaciones_ficha_completa">Notificaciones: %1$s</string>
+    <string name="modo_claro">Modo: Claro</string>
+</resources>
