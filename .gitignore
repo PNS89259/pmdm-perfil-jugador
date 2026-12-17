@@ -1,0 +1,18 @@
+# Gradle y compilación
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Configuración local (ruta del SDK de cada equipo)
+local.properties
+
+# Android Studio / IntelliJ (se regenera al abrir el proyecto)
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+desktop.ini
