@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perfil_de_jugador">Player profile</string>
+    <string name="perfil_todav_a_no_guardado">Profile not yet saved</string>
+    <string name="recibir_notificaciones">Receive notifications</string>
+    <string name="preferencias">Preferences</string>
+    <string name="configura_las_preferencias_de_tur_perfil_antes_de_guardar_los_cambios">Configure your profile preferences before saving changes.</string>
+    <string name="nombre_del_jugador">Player name</string>
+    <string name="alias">Alias</string>
+    <string name="guardar_perfil">Save profile</string>
+    <string name="ocutar_preferencias">Hide preferences</string>
+    <string name="ver_ficha_completa">View full profile</string>
+    <string name="modo_oscuro">Dark mode</string>
+    <string name="nombre">Name</string>
+    <string name="notificaciones">Notifications</string>
+    <string name="modo_oscuro_ficha_completa">Dark Mode</string>
+    <string name="descripcion">Description</string>
+    <string name="mostrar_preferencias">Show Preferences</string>
+    <string name="ocultar_preferencias">Hide Preferences</string>
+    <string name="activadas">activated</string>
+    <string name="desactivadas">disabled</string>
+    <string name="oscuro">dark</string>
+    <string name="claro">light</string>
+    <string name="notificaciones_modo">%1$s * Notifications: %2$s * Mode: %3$s</string>
+    <string name="jugador_desconocido">Unknown Player</string>
+    <string name="jugador_desconocido_ficha_completa">Unknown Player</string>
+    <string name="activadas_ficha_completa">Activated</string>
+    <string name="desactivadas_ficha_completa">Disabled</string>
+    <string name="notificaciones_ficha_completa">Notifications: %1$s</string>
+    <string name="modo_claro">Mode: Light</string>
+</resources>
